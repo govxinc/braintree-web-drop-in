@@ -1,0 +1,26 @@
+title = "GOVX Gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Allow Application Insights connection strings in appsettings files"
+condition = "AND"
+paths = [
+  '''(^|/|\\)appsettings(\.[^.\/\\]+)?\.json$'''
+]
+regexTarget = "line"
+regexes = [
+  '''"ConnectionString"\s*:\s*"InstrumentationKey='''
+]
+
+[[allowlists]]
+description = "Allow Application Insights connection strings in Helm values files"
+condition = "AND"
+paths = [
+  '''(^|/|\\)values(\.[^.\/\\]+)?\.yaml$'''
+]
+regexTarget = "line"
+regexes = [
+  '''appinsights\.connectionString:\s*InstrumentationKey='''
+]
