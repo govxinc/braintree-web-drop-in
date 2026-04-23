@@ -2,7 +2,16 @@ apiVersion: govx.io/v1
 kind: RepoState
 metadata:
   repo: govxinc/braintree-web-drop-in
-  updated_at: 2026-04-10T15:57:56Z
+  updated_at: 2026-04-23T19:38:15Z
   updated_by: govx-orchestrator
-standards: {}
+standards:
+  security:
+    gitleaks:
+      clean: true
+      report_path: .govx/security/gitleaks_report_v0_0_1.json
+      secrets_detected: false
+      last_scan: 2026-04-23T19:38:15Z
+      findings_count: 0
+    version: 0.0.1
+    applied_at: 2026-04-23T19:38:15Z
 

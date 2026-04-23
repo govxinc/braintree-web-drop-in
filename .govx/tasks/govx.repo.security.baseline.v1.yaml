@@ -1,0 +1,16 @@
+task_id: govx.repo.security.baseline.v1
+task_version: 1.0.0
+status: succeeded
+applied_at: 2026-04-23T14:38:15-05:00
+applied_by: govx-orchestrator
+run_id: 20260423-143733
+execution:
+  mode: apply
+  branch: security-baseline-0.0.1
+  pull_request: requested
+data:
+  report_path: .govx/security/gitleaks_report_v0_0_1.json
+  secrets_detected: false
+  findings_count: 0
+  clean: true
+
